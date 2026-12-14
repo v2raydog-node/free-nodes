@@ -10,21 +10,33 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-- name: 🇳🇱 荷兰_03 - v2raydog.com
-  server: 13.141.36.136
-  port: 443
+- name: 🇱🇰 斯里兰卡_01 - v2raydog.com
+  server: 104.16.148.244
+  port: 8080
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
   skip-cert-verify: true
-  network: xhttp
-  reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: ios
-- name: 🇳🇱 荷兰_01 - v2raydog.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇩🇪 德国_03 - v2raydog.com
+  server: aisplay.ais.co.th
+  port: 80
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇳🇱 荷兰_04 - v2raydog.com
   server: 13.141.51.162
   port: 443
   type: vless
@@ -38,33 +50,48 @@ proxies:
     short-id: e1fe01eaac657173
   servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
+- name: 🇳🇱 荷兰_01 - v2raydog.com
+  server: 13.141.36.136
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: xhttp
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: ios
 - name: 🇩🇪 德国_02 - v2raydog.com
-  server: 172.67.156.116
-  port: 2052
+  server: 71b840t.de40.hopnode.icu
+  port: 443
   type: vless
   udp: true
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  tls: false
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+  tls: true
   skip-cert-verify: true
-  network: ws
-  servername: 172.67.156.116
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国_04 - v2raydog.com
-  server: aisplay.ais.co.th
-  port: 80
+  network: tcp
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de40.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇨🇭 瑞士_01 - v2raydog.com
+  server: e3b2d8x.ch1.h1clayd.click
+  port: 443
   type: vless
   udp: true
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  tls: false
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
+  network: xhttp
+  reality-opts:
+    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+    short-id: c898929c408fec52
+  servername: e3b2d8x.ch1.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇩🇪 德国_01 - v2raydog.com
   server: 130.78.23.12
   port: 443
@@ -80,8 +107,8 @@ proxies:
     short-id: f7d0420b8ab26060
   servername: de3.global-cdn.org
   client-fingerprint: firefox
-- name: 🇳🇬 尼日利亚_01 - v2raydog.com
-  server: 35752dr.es1.hopnode.icu
+- name: 🇪🇸 西班牙_01 - v2raydog.com
+  server: 169.40.37.218
   port: 25330
   type: vless
   udp: true
@@ -94,65 +121,23 @@ proxies:
     public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
     short-id: d5ecb7f638c7d229
   servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利_05 - v2raydog.com
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_09 - v2raydog.com
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚_01 - v2raydog.com
-  server: 79.182.72.1
-  port: 443
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰_01 - v2raydog.com
+  server: r8.pythonmakemigreat.wiki
+  port: 8443
   type: vless
   udp: true
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   tls: true
   skip-cert-verify: true
-  network: tcp
+  network: xhttp
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: safari
 - name: 🇮🇹 意大利_06 - v2raydog.com
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_03 - v2raydog.com
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_10 - v2raydog.com
   server: 202.50.253.63
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_01 - v2raydog.com
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_02 - v2raydog.com
-  server: 202.50.253.99
   port: 19999
   type: ss
   udp: true
@@ -172,7 +157,91 @@ proxies:
     short-id: ec25ece1e3a2ca63
   servername: 90ac46t.msk1.safetunn.shop
   client-fingerprint: firefox
+- name: 🇮🇹 意大利_10 - v2raydog.com
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚_01 - v2raydog.com
+  server: 79.182.72.1
+  port: 443
+  type: vless
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇮🇹 意大利_09 - v2raydog.com
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_07 - v2raydog.com
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_08 - v2raydog.com
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇱 荷兰_02 - v2raydog.com
+  server: 196.196.148.85
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利_01 - v2raydog.com
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_02 - v2raydog.com
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_05 - v2raydog.com
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利_04 - v2raydog.com
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 荷兰_03 - v2raydog.com
   server: 196.242.10.27
   port: 443
   type: vless
@@ -186,42 +255,6 @@ proxies:
     short-id: 3c32e1d148f1b29c
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇳🇪 尼日尔_01 - v2raydog.com
-  server: 196.196.148.187
-  port: 443
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利_07 - v2raydog.com
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇹 立陶宛_01 - v2raydog.com
-  server: 45.15.179.54
-  port: 443
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
 - name: 🇸🇪 瑞典_01 - v2raydog.com
   server: 196.196.148.227
   port: 443
@@ -235,7 +268,6 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
 - name: 🇵🇱 波兰_01 - v2raydog.com
   server: 45.92.143.22
   port: 443
@@ -250,37 +282,58 @@ proxies:
     short-id: 1463e3da6fb051f8
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰_04 - v2raydog.com
-  server: 196.196.148.85
+- name: 🇱🇹 立陶宛_01 - v2raydog.com
+  server: 45.15.179.54
   port: 443
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
   skip-cert-verify: true
   network: tcp
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: chrome
-- name: 🇺🇸 美国_02 - v2raydog.com
-  server: 153.56.230.6
+- name: 🇩🇪 德国_04 - v2raydog.com
+  server: 196.196.148.187
   port: 443
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   tls: true
   skip-cert-verify: true
-  network: grpc
+  network: tcp
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  servername: 0592efg.us8.h1clayd.click
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+  servername: 33999at.de22.hopnode.icu
   client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- name: 🇺🇸 美国_01 - v2raydog.com
+- name: 🇮🇹 意大利_03 - v2raydog.com
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷 土耳其_01 - v2raydog.com
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇺🇸 美国_02 - v2raydog.com
   server: cdn-usa.peregrine-sub.net
   port: 25323
   type: vless
@@ -295,7 +348,7 @@ proxies:
     short-id: 9b4f3c3936a17085
   servername: cdn-usa.peregrine-sub.net
   client-fingerprint: edge
-- name: 🇺🇸 美国_03 - v2raydog.com
+- name: 🇺🇸 美国_01 - v2raydog.com
   server: 196.196.148.234
   port: 443
   type: vless
@@ -310,52 +363,58 @@ proxies:
     short-id: 0fce982486ad9e62
   servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: firefox
-- name: 🇮🇹 意大利_08 - v2raydog.com
-  server: 202.50.253.36
-  port: 19999
-  type: ss
+- name: 🇺🇸 美国_03 - v2raydog.com
+  server: 153.56.230.6
+  port: 443
+  type: vless
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_04 - v2raydog.com
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: grpc
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
   - 🇭🇰 香港_01 - v2raydog.com
-  - 🇳🇱 荷兰_03 - v2raydog.com
+  - 🇱🇰 斯里兰卡_01 - v2raydog.com
+  - 🇩🇪 德国_03 - v2raydog.com
+  - 🇳🇱 荷兰_04 - v2raydog.com
   - 🇳🇱 荷兰_01 - v2raydog.com
   - 🇩🇪 德国_02 - v2raydog.com
-  - 🇩🇪 德国_04 - v2raydog.com
+  - 🇨🇭 瑞士_01 - v2raydog.com
   - 🇩🇪 德国_01 - v2raydog.com
-  - 🇳🇬 尼日利亚_01 - v2raydog.com
-  - 🇮🇹 意大利_05 - v2raydog.com
-  - 🇮🇹 意大利_09 - v2raydog.com
-  - 🇪🇪 爱沙尼亚_01 - v2raydog.com
+  - 🇪🇸 西班牙_01 - v2raydog.com
+  - 🇫🇮 芬兰_01 - v2raydog.com
   - 🇮🇹 意大利_06 - v2raydog.com
-  - 🇮🇹 意大利_03 - v2raydog.com
+  - 🇷🇺 俄罗斯_01 - v2raydog.com
   - 🇮🇹 意大利_10 - v2raydog.com
+  - 🇪🇪 爱沙尼亚_01 - v2raydog.com
+  - 🇮🇹 意大利_09 - v2raydog.com
+  - 🇮🇹 意大利_07 - v2raydog.com
+  - 🇮🇹 意大利_08 - v2raydog.com
+  - 🇳🇱 荷兰_02 - v2raydog.com
   - 🇮🇹 意大利_01 - v2raydog.com
   - 🇮🇹 意大利_02 - v2raydog.com
-  - 🇷🇺 俄罗斯_01 - v2raydog.com
-  - 🇳🇱 荷兰_02 - v2raydog.com
-  - 🇳🇪 尼日尔_01 - v2raydog.com
-  - 🇮🇹 意大利_07 - v2raydog.com
-  - 🇱🇹 立陶宛_01 - v2raydog.com
+  - 🇮🇹 意大利_05 - v2raydog.com
+  - 🇮🇹 意大利_04 - v2raydog.com
+  - 🇳🇱 荷兰_03 - v2raydog.com
   - 🇸🇪 瑞典_01 - v2raydog.com
   - 🇵🇱 波兰_01 - v2raydog.com
-  - 🇳🇱 荷兰_04 - v2raydog.com
+  - 🇱🇹 立陶宛_01 - v2raydog.com
+  - 🇩🇪 德国_04 - v2raydog.com
+  - 🇮🇹 意大利_03 - v2raydog.com
+  - 🇹🇷 土耳其_01 - v2raydog.com
   - 🇺🇸 美国_02 - v2raydog.com
   - 🇺🇸 美国_01 - v2raydog.com
   - 🇺🇸 美国_03 - v2raydog.com
-  - 🇮🇹 意大利_08 - v2raydog.com
-  - 🇮🇹 意大利_04 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
