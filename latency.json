@@ -1,1176 +1,1158 @@
 {
-  "tested_at": "2026-12-18T20:00:09+08:00",
+  "tested_at": "2026-12-19T08:00:08+08:00",
   "method": "TCP connect",
   "nodes": [
     {
-      "name": "🇺🇸 美国_09 - v2raydog.com",
-      "country_region": "美国",
+      "name": "🇮🇹 意大利_05 - v2raydog.com",
+      "country_region": "意大利",
       "protocol": "vless",
-      "tcp_ms": 150.64
-    },
-    {
-      "name": "🇳🇱 荷兰_05 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 165.56
-    },
-    {
-      "name": "🇺🇸 美国_02 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 166.71
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 175.63
-    },
-    {
-      "name": "🇩🇪 德国_05 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 175.98
-    },
-    {
-      "name": "🇨🇭 瑞士_01 - v2raydog.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 176.4
+      "tcp_ms": 46.32
     },
     {
       "name": "🇨🇭 瑞士_02 - v2raydog.com",
       "country_region": "瑞士",
       "protocol": "vless",
-      "tcp_ms": 177.89
+      "tcp_ms": 161.73
     },
     {
-      "name": "🇺🇸 美国_01 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 188.9
-    },
-    {
-      "name": "🇩🇪 德国_04 - v2raydog.com",
-      "country_region": "德国",
+      "name": "🇨🇭 瑞士_01 - v2raydog.com",
+      "country_region": "瑞士",
       "protocol": "vless",
-      "tcp_ms": 190.16
-    },
-    {
-      "name": "🇩🇪 德国_09 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 192.23
-    },
-    {
-      "name": "🇺🇸 美国_03 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 193.29
-    },
-    {
-      "name": "🇸🇪 瑞典_01 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 198.73
-    },
-    {
-      "name": "🇬🇧 英国_01 - v2raydog.com",
-      "country_region": "英国",
-      "protocol": "vless",
-      "tcp_ms": 201.7
-    },
-    {
-      "name": "🇨🇦 加拿大_03 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 205.73
-    },
-    {
-      "name": "🇨🇦 加拿大_02 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 209.01
-    },
-    {
-      "name": "🇸🇪 瑞典_02 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 209.45
-    },
-    {
-      "name": "🇺🇸 美国_10 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 209.54
-    },
-    {
-      "name": "🇨🇦 加拿大_01 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 212.31
-    },
-    {
-      "name": "🇳🇱 荷兰_01 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 222.41
-    },
-    {
-      "name": "🇨🇦 加拿大_04 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 226.96
-    },
-    {
-      "name": "🇨🇦 加拿大_05 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 234.03
-    },
-    {
-      "name": "🇩🇪 德国_02 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 234.52
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 235.47
-    },
-    {
-      "name": "🇺🇸 美国_04 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 235.57
-    },
-    {
-      "name": "🇺🇸 美国_07 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 238.56
-    },
-    {
-      "name": "🇺🇸 美国_05 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 247.6
-    },
-    {
-      "name": "🇺🇸 美国_08 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 249.03
-    },
-    {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 254.1
-    },
-    {
-      "name": "🇩🇪 德国_06 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 267.99
-    },
-    {
-      "name": "🇺🇸 美国_06 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 293.98
-    },
-    {
-      "name": "🇵🇱 波兰_01 - v2raydog.com",
-      "country_region": "波兰",
-      "protocol": "vless",
-      "tcp_ms": 303.99
-    },
-    {
-      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
-      "country_region": "KZ",
-      "protocol": "vless",
-      "tcp_ms": 304.08
-    },
-    {
-      "name": "🇩🇪 德国_07 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 321.75
+      "tcp_ms": 170.66
     },
     {
       "name": "🇩🇪 德国_01 - v2raydog.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 323.91
+      "tcp_ms": 177.09
     },
     {
-      "name": "🇮🇹 意大利_01 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 324.44
+      "name": "🇸🇪 瑞典_02 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 179.46
     },
     {
-      "name": "🇮🇹 意大利_08 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 325.16
+      "name": "🇺🇸 美国_01 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 186.71
     },
     {
-      "name": "🇸🇬 新加坡_01 - v2raydog.com",
-      "country_region": "新加坡",
-      "protocol": "ss",
-      "tcp_ms": 325.61
+      "name": "🇺🇸 美国_02 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 186.98
     },
     {
-      "name": "🇮🇹 意大利_07 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 326.72
-    },
-    {
-      "name": "🇩🇪 德国_10 - v2raydog.com",
+      "name": "🇩🇪 德国_03 - v2raydog.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 327.65
+      "tcp_ms": 188.66
     },
     {
-      "name": "🇮🇹 意大利_05 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 329.03
+      "name": "🇳🇱 荷兰_01 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 192.04
     },
     {
-      "name": "🇮🇹 意大利_02 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 329.94
+      "name": "🇨🇦 加拿大_04 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 201.25
     },
     {
-      "name": "🇮🇹 意大利_06 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 334.9
+      "name": "🇨🇦 加拿大_05 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 203.8
     },
     {
-      "name": "🇮🇹 意大利_09 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 338.22
+      "name": "🇨🇦 加拿大_02 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 204.74
+    },
+    {
+      "name": "🇳🇱 荷兰_03 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 207.83
+    },
+    {
+      "name": "🇨🇦 加拿大_03 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 209.17
+    },
+    {
+      "name": "🇩🇪 德国_05 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 211.76
+    },
+    {
+      "name": "🇨🇦 加拿大_01 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 213.51
+    },
+    {
+      "name": "🇱🇹 立陶宛_01 - v2raydog.com",
+      "country_region": "LT",
+      "protocol": "vless",
+      "tcp_ms": 221.34
+    },
+    {
+      "name": "🇸🇪 瑞典_01 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 223.2
+    },
+    {
+      "name": "🇳🇱 荷兰_02 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 226.96
     },
     {
       "name": "🇮🇹 意大利_04 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 339.7
+      "tcp_ms": 228.07
     },
     {
-      "name": "🇪🇸 西班牙_01 - v2raydog.com",
-      "country_region": "西班牙",
+      "name": "🇩🇪 德国_07 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 229.1
+    },
+    {
+      "name": "🇩🇪 德国_06 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 230.14
+    },
+    {
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 233.03
+    },
+    {
+      "name": "🇺🇸 美国_06 - v2raydog.com",
+      "country_region": "美国",
       "protocol": "ss",
-      "tcp_ms": 340.9
+      "tcp_ms": 239.66
+    },
+    {
+      "name": "🇬🇧 英国_02 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 240.5
+    },
+    {
+      "name": "🇮🇹 意大利_08 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 240.97
+    },
+    {
+      "name": "🇺🇸 美国_03 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 243.23
+    },
+    {
+      "name": "🇩🇪 德国_04 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 251.94
+    },
+    {
+      "name": "🇩🇪 德国_10 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 252.09
+    },
+    {
+      "name": "🇮🇹 意大利_06 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 255.94
+    },
+    {
+      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
+      "country_region": "KZ",
+      "protocol": "vless",
+      "tcp_ms": 259.96
     },
     {
       "name": "🇩🇪 德国_08 - v2raydog.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 342.32
+      "tcp_ms": 260.71
     },
     {
-      "name": "🇩🇪 德国_03 - v2raydog.com",
-      "country_region": "德国",
+      "name": "🇪🇸 西班牙_01 - v2raydog.com",
+      "country_region": "西班牙",
       "protocol": "ss",
-      "tcp_ms": 346.33
+      "tcp_ms": 262.37
+    },
+    {
+      "name": "🇩🇪 德国_09 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 267.21
     },
     {
       "name": "🇮🇹 意大利_03 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 346.92
+      "tcp_ms": 267.62
+    },
+    {
+      "name": "🇺🇸 美国_04 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 270.82
+    },
+    {
+      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 272.12
+    },
+    {
+      "name": "🇮🇹 意大利_01 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 273.86
+    },
+    {
+      "name": "🇩🇪 德国_02 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 275.34
+    },
+    {
+      "name": "🇪🇸 西班牙_02 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 276.5
+    },
+    {
+      "name": "🇮🇹 意大利_11 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 282.22
+    },
+    {
+      "name": "🇮🇹 意大利_07 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 284.22
+    },
+    {
+      "name": "🇱🇾 利比亚_01 - v2raydog.com",
+      "country_region": "LY",
+      "protocol": "vless",
+      "tcp_ms": 287.32
+    },
+    {
+      "name": "🇺🇸 美国_05 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 288.69
+    },
+    {
+      "name": "🇮🇹 意大利_09 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.78
     },
     {
       "name": "🇮🇹 意大利_10 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 347.06
+      "tcp_ms": 303.2
+    },
+    {
+      "name": "🇩🇪 德国_11 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 303.37
+    },
+    {
+      "name": "🇩🇪 德国_12 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 318.8
     }
   ],
   "clash": [
     {
-      "name": "🇺🇸 美国_09 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 150.64
-    },
-    {
-      "name": "🇺🇸 美国_02 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 169.56
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 175.63
-    },
-    {
       "name": "🇨🇭 瑞士_02 - v2raydog.com",
       "country_region": "瑞士",
       "protocol": "vless",
-      "tcp_ms": 177.89
-    },
-    {
-      "name": "🇩🇪 德国_05 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 181.02
-    },
-    {
-      "name": "🇨🇭 瑞士_01 - v2raydog.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 189.77
-    },
-    {
-      "name": "🇩🇪 德国_04 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 190.16
-    },
-    {
-      "name": "🇩🇪 德国_09 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 192.23
-    },
-    {
-      "name": "🇺🇸 美国_03 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 193.29
-    },
-    {
-      "name": "🇸🇪 瑞典_01 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 198.73
-    },
-    {
-      "name": "🇨🇦 加拿大_02 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 209.01
-    },
-    {
-      "name": "🇸🇪 瑞典_02 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 209.45
-    },
-    {
-      "name": "🇳🇱 荷兰_01 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 222.41
-    },
-    {
-      "name": "🇳🇱 荷兰_05 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 225.2
-    },
-    {
-      "name": "🇨🇦 加拿大_05 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 234.03
-    },
-    {
-      "name": "🇩🇪 德国_02 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 234.52
-    },
-    {
-      "name": "🇨🇦 加拿大_03 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 234.71
-    },
-    {
-      "name": "🇺🇸 美国_07 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 238.56
-    },
-    {
-      "name": "🇺🇸 美国_05 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 247.6
-    },
-    {
-      "name": "🇺🇸 美国_08 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 249.03
-    },
-    {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 254.1
-    },
-    {
-      "name": "🇺🇸 美国_04 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 274.23
-    },
-    {
-      "name": "🇩🇪 德国_06 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 293.11
-    },
-    {
-      "name": "🇺🇸 美国_06 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 293.98
-    },
-    {
-      "name": "🇵🇱 波兰_01 - v2raydog.com",
-      "country_region": "波兰",
-      "protocol": "vless",
-      "tcp_ms": 303.99
-    },
-    {
-      "name": "🇩🇪 德国_07 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 321.75
-    },
-    {
-      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
-      "country_region": "KZ",
-      "protocol": "vless",
-      "tcp_ms": 322.27
-    },
-    {
-      "name": "🇮🇹 意大利_08 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 325.16
-    },
-    {
-      "name": "🇮🇹 意大利_01 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 327.35
-    },
-    {
-      "name": "🇩🇪 德国_10 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 327.65
-    },
-    {
-      "name": "🇮🇹 意大利_02 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 329.94
-    },
-    {
-      "name": "🇮🇹 意大利_06 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 334.9
-    },
-    {
-      "name": "🇮🇹 意大利_09 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 338.22
-    },
-    {
-      "name": "🇩🇪 德国_08 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 342.32
+      "tcp_ms": 162.91
     },
     {
       "name": "🇩🇪 德国_01 - v2raydog.com",
       "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 358.07
+      "tcp_ms": 177.09
     },
     {
-      "name": "🇮🇹 意大利_10 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 358.54
+      "name": "🇸🇪 瑞典_02 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 179.46
     },
     {
-      "name": "🇪🇸 西班牙_01 - v2raydog.com",
-      "country_region": "西班牙",
-      "protocol": "ss",
-      "tcp_ms": 366.91
+      "name": "🇨🇭 瑞士_01 - v2raydog.com",
+      "country_region": "瑞士",
+      "protocol": "vless",
+      "tcp_ms": 180.64
     },
     {
-      "name": "🇮🇹 意大利_04 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 375.5
-    },
-    {
-      "name": "🇮🇹 意大利_07 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 376.94
-    },
-    {
-      "name": "🇮🇹 意大利_03 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 381.54
-    },
-    {
-      "name": "🇮🇹 意大利_05 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 382.48
-    },
-    {
-      "name": "🇩🇪 德国_03 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "ss",
-      "tcp_ms": 385.77
+      "name": "🇺🇸 美国_02 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 186.98
     },
     {
       "name": "🇺🇸 美国_01 - v2raydog.com",
       "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 1181.93
-    },
-    {
-      "name": "🇺🇸 美国_10 - v2raydog.com",
-      "country_region": "美国",
       "protocol": "vless",
-      "tcp_ms": 1210.51
+      "tcp_ms": 196.48
     },
     {
       "name": "🇨🇦 加拿大_04 - v2raydog.com",
       "country_region": "加拿大",
       "protocol": "vless",
-      "tcp_ms": 1240.2
+      "tcp_ms": 201.25
+    },
+    {
+      "name": "🇨🇦 加拿大_05 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 203.8
+    },
+    {
+      "name": "🇨🇦 加拿大_02 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 204.74
+    },
+    {
+      "name": "🇳🇱 荷兰_01 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 206.35
     },
     {
       "name": "🇨🇦 加拿大_01 - v2raydog.com",
       "country_region": "加拿大",
       "protocol": "vless",
-      "tcp_ms": 1243.75
+      "tcp_ms": 213.51
     },
     {
-      "name": "🇸🇬 新加坡_01 - v2raydog.com",
-      "country_region": "新加坡",
+      "name": "🇩🇪 德国_05 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 219.66
+    },
+    {
+      "name": "🇱🇹 立陶宛_01 - v2raydog.com",
+      "country_region": "LT",
+      "protocol": "vless",
+      "tcp_ms": 221.34
+    },
+    {
+      "name": "🇨🇦 加拿大_03 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 221.93
+    },
+    {
+      "name": "🇸🇪 瑞典_01 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 223.2
+    },
+    {
+      "name": "🇳🇱 荷兰_02 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 226.96
+    },
+    {
+      "name": "🇮🇹 意大利_04 - v2raydog.com",
+      "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 1346.19
+      "tcp_ms": 228.07
+    },
+    {
+      "name": "🇩🇪 德国_03 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 228.45
+    },
+    {
+      "name": "🇩🇪 德国_06 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 230.14
+    },
+    {
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 233.03
+    },
+    {
+      "name": "🇩🇪 德国_07 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 236.49
+    },
+    {
+      "name": "🇺🇸 美国_06 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 239.66
+    },
+    {
+      "name": "🇮🇹 意大利_08 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 240.97
+    },
+    {
+      "name": "🇬🇧 英国_02 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 251.01
+    },
+    {
+      "name": "🇩🇪 德国_04 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 251.94
+    },
+    {
+      "name": "🇩🇪 德国_10 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 252.09
+    },
+    {
+      "name": "🇮🇹 意大利_06 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 255.94
+    },
+    {
+      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
+      "country_region": "KZ",
+      "protocol": "vless",
+      "tcp_ms": 259.96
+    },
+    {
+      "name": "🇪🇸 西班牙_01 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 262.37
+    },
+    {
+      "name": "🇩🇪 德国_09 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 267.21
+    },
+    {
+      "name": "🇮🇹 意大利_03 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 267.62
+    },
+    {
+      "name": "🇺🇸 美国_03 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 269.92
+    },
+    {
+      "name": "🇳🇱 荷兰_03 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 271.3
+    },
+    {
+      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 272.12
+    },
+    {
+      "name": "🇮🇹 意大利_01 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 273.86
+    },
+    {
+      "name": "🇩🇪 德国_02 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 275.34
+    },
+    {
+      "name": "🇪🇸 西班牙_02 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 276.5
+    },
+    {
+      "name": "🇺🇸 美国_04 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 283.51
+    },
+    {
+      "name": "🇱🇾 利比亚_01 - v2raydog.com",
+      "country_region": "LY",
+      "protocol": "vless",
+      "tcp_ms": 287.32
+    },
+    {
+      "name": "🇮🇹 意大利_07 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.86
+    },
+    {
+      "name": "🇺🇸 美国_05 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 296.08
+    },
+    {
+      "name": "🇮🇹 意大利_09 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 302.7
+    },
+    {
+      "name": "🇩🇪 德国_11 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 303.37
+    },
+    {
+      "name": "🇩🇪 德国_08 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 304.19
+    },
+    {
+      "name": "🇮🇹 意大利_10 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 310.96
+    },
+    {
+      "name": "🇮🇹 意大利_11 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 334.33
+    },
+    {
+      "name": "🇩🇪 德国_12 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 346.09
     }
   ],
   "v2ray": [
     {
-      "name": "🇳🇱 荷兰_05 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 165.56
-    },
-    {
-      "name": "🇺🇸 美国_02 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 166.71
-    },
-    {
-      "name": "🇩🇪 德国_05 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 175.98
-    },
-    {
-      "name": "🇨🇭 瑞士_01 - v2raydog.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 176.4
-    },
-    {
-      "name": "🇺🇸 美国_01 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 188.9
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 189.65
-    },
-    {
-      "name": "🇬🇧 英国_01 - v2raydog.com",
-      "country_region": "英国",
-      "protocol": "vless",
-      "tcp_ms": 201.7
-    },
-    {
-      "name": "🇩🇪 德国_09 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 202.19
-    },
-    {
-      "name": "🇨🇦 加拿大_03 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 205.73
-    },
-    {
-      "name": "🇺🇸 美国_10 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 209.54
-    },
-    {
-      "name": "🇨🇦 加拿大_01 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 212.31
-    },
-    {
-      "name": "🇸🇪 瑞典_02 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 219.18
-    },
-    {
-      "name": "🇨🇦 加拿大_02 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 221.87
-    },
-    {
-      "name": "🇩🇪 德国_04 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 226.43
-    },
-    {
-      "name": "🇨🇦 加拿大_04 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 226.96
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 235.47
-    },
-    {
-      "name": "🇺🇸 美国_04 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 235.57
-    },
-    {
-      "name": "🇺🇸 美国_09 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 237.14
-    },
-    {
-      "name": "🇨🇦 加拿大_05 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 237.69
-    },
-    {
-      "name": "🇸🇪 瑞典_01 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 243.84
-    },
-    {
-      "name": "🇺🇸 美国_08 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 259.67
-    },
-    {
-      "name": "🇩🇪 德国_02 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 259.92
-    },
-    {
-      "name": "🇩🇪 德国_06 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 267.99
-    },
-    {
-      "name": "🇺🇸 美国_05 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 276.37
-    },
-    {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 277.45
-    },
-    {
-      "name": "🇳🇱 荷兰_01 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 292.87
-    },
-    {
-      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
-      "country_region": "KZ",
-      "protocol": "vless",
-      "tcp_ms": 304.08
-    },
-    {
-      "name": "🇺🇸 美国_06 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 304.15
-    },
-    {
-      "name": "🇵🇱 波兰_01 - v2raydog.com",
-      "country_region": "波兰",
-      "protocol": "vless",
-      "tcp_ms": 304.57
-    },
-    {
-      "name": "🇩🇪 德国_01 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 323.91
-    },
-    {
-      "name": "🇮🇹 意大利_01 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 324.44
-    },
-    {
-      "name": "🇸🇬 新加坡_01 - v2raydog.com",
-      "country_region": "新加坡",
-      "protocol": "ss",
-      "tcp_ms": 325.61
-    },
-    {
-      "name": "🇮🇹 意大利_07 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 326.72
-    },
-    {
       "name": "🇮🇹 意大利_05 - v2raydog.com",
       "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 329.03
-    },
-    {
-      "name": "🇩🇪 德国_10 - v2raydog.com",
-      "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 333.39
-    },
-    {
-      "name": "🇮🇹 意大利_04 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 339.7
-    },
-    {
-      "name": "🇪🇸 西班牙_01 - v2raydog.com",
-      "country_region": "西班牙",
-      "protocol": "ss",
-      "tcp_ms": 340.9
-    },
-    {
-      "name": "🇩🇪 德国_03 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "ss",
-      "tcp_ms": 346.33
-    },
-    {
-      "name": "🇮🇹 意大利_03 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 346.92
-    },
-    {
-      "name": "🇮🇹 意大利_10 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 347.06
-    },
-    {
-      "name": "🇩🇪 德国_07 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 360.23
-    },
-    {
-      "name": "🇮🇹 意大利_06 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 367.67
-    },
-    {
-      "name": "🇩🇪 德国_08 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 387.2
-    },
-    {
-      "name": "🇮🇹 意大利_08 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 390.73
+      "tcp_ms": 46.32
     },
     {
       "name": "🇨🇭 瑞士_02 - v2raydog.com",
       "country_region": "瑞士",
       "protocol": "vless",
-      "tcp_ms": 1186.9
+      "tcp_ms": 161.73
+    },
+    {
+      "name": "🇨🇭 瑞士_01 - v2raydog.com",
+      "country_region": "瑞士",
+      "protocol": "vless",
+      "tcp_ms": 170.66
+    },
+    {
+      "name": "🇺🇸 美国_01 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 186.71
+    },
+    {
+      "name": "🇩🇪 德国_03 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 188.66
+    },
+    {
+      "name": "🇳🇱 荷兰_01 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 192.04
+    },
+    {
+      "name": "🇺🇸 美国_02 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 206.93
+    },
+    {
+      "name": "🇳🇱 荷兰_03 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 207.83
+    },
+    {
+      "name": "🇨🇦 加拿大_03 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 209.17
+    },
+    {
+      "name": "🇨🇦 加拿大_02 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 209.39
+    },
+    {
+      "name": "🇩🇪 德国_01 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 210.9
+    },
+    {
+      "name": "🇩🇪 德国_05 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 211.76
+    },
+    {
+      "name": "🇨🇦 加拿大_05 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 216.38
+    },
+    {
+      "name": "🇨🇦 加拿大_01 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 223.7
+    },
+    {
+      "name": "🇩🇪 德国_07 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 229.1
+    },
+    {
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 237.94
+    },
+    {
+      "name": "🇸🇪 瑞典_02 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 240.28
+    },
+    {
+      "name": "🇬🇧 英国_02 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 240.5
+    },
+    {
+      "name": "🇸🇪 瑞典_01 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 242.69
     },
     {
       "name": "🇺🇸 美国_03 - v2raydog.com",
       "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 1211.26
+      "protocol": "ss",
+      "tcp_ms": 243.23
     },
     {
-      "name": "🇺🇸 美国_07 - v2raydog.com",
-      "country_region": "美国",
+      "name": "🇨🇦 加拿大_04 - v2raydog.com",
+      "country_region": "加拿大",
       "protocol": "vless",
-      "tcp_ms": 1247.81
+      "tcp_ms": 245.06
     },
     {
-      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "name": "🇳🇱 荷兰_02 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 260.33
+    },
+    {
+      "name": "🇮🇹 意大利_06 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 1356.82
+      "tcp_ms": 260.62
+    },
+    {
+      "name": "🇩🇪 德国_08 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 260.71
+    },
+    {
+      "name": "🇺🇸 美国_06 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 260.88
+    },
+    {
+      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
+      "country_region": "KZ",
+      "protocol": "vless",
+      "tcp_ms": 262.54
+    },
+    {
+      "name": "🇩🇪 德国_06 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 264.73
+    },
+    {
+      "name": "🇮🇹 意大利_08 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 268.38
+    },
+    {
+      "name": "🇺🇸 美国_04 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 270.82
+    },
+    {
+      "name": "🇩🇪 德国_09 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 273.48
+    },
+    {
+      "name": "🇩🇪 德国_10 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 279.73
+    },
+    {
+      "name": "🇮🇹 意大利_11 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 282.22
+    },
+    {
+      "name": "🇪🇸 西班牙_01 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 282.49
+    },
+    {
+      "name": "🇮🇹 意大利_07 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 284.22
+    },
+    {
+      "name": "🇩🇪 德国_04 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 286.88
+    },
+    {
+      "name": "🇺🇸 美国_05 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 288.69
+    },
+    {
+      "name": "🇪🇸 西班牙_02 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 291.29
+    },
+    {
+      "name": "🇮🇹 意大利_03 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.67
     },
     {
       "name": "🇮🇹 意大利_09 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 1407.13
+      "tcp_ms": 292.78
+    },
+    {
+      "name": "🇮🇹 意大利_04 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.83
+    },
+    {
+      "name": "🇱🇾 利比亚_01 - v2raydog.com",
+      "country_region": "LY",
+      "protocol": "vless",
+      "tcp_ms": 292.99
+    },
+    {
+      "name": "🇱🇹 立陶宛_01 - v2raydog.com",
+      "country_region": "LT",
+      "protocol": "vless",
+      "tcp_ms": 293.14
+    },
+    {
+      "name": "🇮🇹 意大利_10 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 303.2
+    },
+    {
+      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 309.19
+    },
+    {
+      "name": "🇩🇪 德国_11 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 310.7
+    },
+    {
+      "name": "🇩🇪 德国_12 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 318.8
+    },
+    {
+      "name": "🇩🇪 德国_02 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 324.75
+    },
+    {
+      "name": "🇮🇹 意大利_01 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 327.64
     }
   ],
   "shadowrocket": [
     {
-      "name": "🇳🇱 荷兰_05 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 165.56
-    },
-    {
-      "name": "🇺🇸 美国_02 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 166.71
-    },
-    {
-      "name": "🇩🇪 德国_05 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 175.98
-    },
-    {
-      "name": "🇨🇭 瑞士_01 - v2raydog.com",
-      "country_region": "瑞士",
-      "protocol": "vless",
-      "tcp_ms": 176.4
-    },
-    {
-      "name": "🇺🇸 美国_01 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 188.9
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 189.65
-    },
-    {
-      "name": "🇬🇧 英国_01 - v2raydog.com",
-      "country_region": "英国",
-      "protocol": "vless",
-      "tcp_ms": 201.7
-    },
-    {
-      "name": "🇩🇪 德国_09 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 202.19
-    },
-    {
-      "name": "🇨🇦 加拿大_03 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 205.73
-    },
-    {
-      "name": "🇺🇸 美国_10 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 209.54
-    },
-    {
-      "name": "🇨🇦 加拿大_01 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 212.31
-    },
-    {
-      "name": "🇸🇪 瑞典_02 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 219.18
-    },
-    {
-      "name": "🇨🇦 加拿大_02 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 221.87
-    },
-    {
-      "name": "🇩🇪 德国_04 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 226.43
-    },
-    {
-      "name": "🇨🇦 加拿大_04 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 226.96
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 235.47
-    },
-    {
-      "name": "🇺🇸 美国_04 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "ss",
-      "tcp_ms": 235.57
-    },
-    {
-      "name": "🇺🇸 美国_09 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 237.14
-    },
-    {
-      "name": "🇨🇦 加拿大_05 - v2raydog.com",
-      "country_region": "加拿大",
-      "protocol": "vless",
-      "tcp_ms": 237.69
-    },
-    {
-      "name": "🇸🇪 瑞典_01 - v2raydog.com",
-      "country_region": "瑞典",
-      "protocol": "vless",
-      "tcp_ms": 243.84
-    },
-    {
-      "name": "🇺🇸 美国_08 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 259.67
-    },
-    {
-      "name": "🇩🇪 德国_02 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 259.92
-    },
-    {
-      "name": "🇩🇪 德国_06 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 267.99
-    },
-    {
-      "name": "🇺🇸 美国_05 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 276.37
-    },
-    {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 277.45
-    },
-    {
-      "name": "🇳🇱 荷兰_01 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 292.87
-    },
-    {
-      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
-      "country_region": "KZ",
-      "protocol": "vless",
-      "tcp_ms": 304.08
-    },
-    {
-      "name": "🇺🇸 美国_06 - v2raydog.com",
-      "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 304.15
-    },
-    {
-      "name": "🇵🇱 波兰_01 - v2raydog.com",
-      "country_region": "波兰",
-      "protocol": "vless",
-      "tcp_ms": 304.57
-    },
-    {
-      "name": "🇩🇪 德国_01 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 323.91
-    },
-    {
-      "name": "🇮🇹 意大利_01 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 324.44
-    },
-    {
-      "name": "🇸🇬 新加坡_01 - v2raydog.com",
-      "country_region": "新加坡",
-      "protocol": "ss",
-      "tcp_ms": 325.61
-    },
-    {
-      "name": "🇮🇹 意大利_07 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 326.72
-    },
-    {
       "name": "🇮🇹 意大利_05 - v2raydog.com",
       "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 329.03
-    },
-    {
-      "name": "🇩🇪 德国_10 - v2raydog.com",
-      "country_region": "德国",
       "protocol": "vless",
-      "tcp_ms": 333.39
-    },
-    {
-      "name": "🇮🇹 意大利_04 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 339.7
-    },
-    {
-      "name": "🇪🇸 西班牙_01 - v2raydog.com",
-      "country_region": "西班牙",
-      "protocol": "ss",
-      "tcp_ms": 340.9
-    },
-    {
-      "name": "🇩🇪 德国_03 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "ss",
-      "tcp_ms": 346.33
-    },
-    {
-      "name": "🇮🇹 意大利_03 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 346.92
-    },
-    {
-      "name": "🇮🇹 意大利_10 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 347.06
-    },
-    {
-      "name": "🇩🇪 德国_07 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 360.23
-    },
-    {
-      "name": "🇮🇹 意大利_06 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 367.67
-    },
-    {
-      "name": "🇩🇪 德国_08 - v2raydog.com",
-      "country_region": "德国",
-      "protocol": "vless",
-      "tcp_ms": 387.2
-    },
-    {
-      "name": "🇮🇹 意大利_08 - v2raydog.com",
-      "country_region": "意大利",
-      "protocol": "ss",
-      "tcp_ms": 390.73
+      "tcp_ms": 46.32
     },
     {
       "name": "🇨🇭 瑞士_02 - v2raydog.com",
       "country_region": "瑞士",
       "protocol": "vless",
-      "tcp_ms": 1186.9
+      "tcp_ms": 161.73
+    },
+    {
+      "name": "🇨🇭 瑞士_01 - v2raydog.com",
+      "country_region": "瑞士",
+      "protocol": "vless",
+      "tcp_ms": 170.66
+    },
+    {
+      "name": "🇺🇸 美国_01 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 186.71
+    },
+    {
+      "name": "🇩🇪 德国_03 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 188.66
+    },
+    {
+      "name": "🇳🇱 荷兰_01 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 192.04
+    },
+    {
+      "name": "🇺🇸 美国_02 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 206.93
+    },
+    {
+      "name": "🇳🇱 荷兰_03 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 207.83
+    },
+    {
+      "name": "🇨🇦 加拿大_03 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 209.17
+    },
+    {
+      "name": "🇨🇦 加拿大_02 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 209.39
+    },
+    {
+      "name": "🇩🇪 德国_01 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 210.9
+    },
+    {
+      "name": "🇩🇪 德国_05 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 211.76
+    },
+    {
+      "name": "🇨🇦 加拿大_05 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 216.38
+    },
+    {
+      "name": "🇨🇦 加拿大_01 - v2raydog.com",
+      "country_region": "加拿大",
+      "protocol": "vless",
+      "tcp_ms": 223.7
+    },
+    {
+      "name": "🇩🇪 德国_07 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 229.1
+    },
+    {
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 237.94
+    },
+    {
+      "name": "🇸🇪 瑞典_02 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 240.28
+    },
+    {
+      "name": "🇬🇧 英国_02 - v2raydog.com",
+      "country_region": "英国",
+      "protocol": "vless",
+      "tcp_ms": 240.5
+    },
+    {
+      "name": "🇸🇪 瑞典_01 - v2raydog.com",
+      "country_region": "瑞典",
+      "protocol": "vless",
+      "tcp_ms": 242.69
     },
     {
       "name": "🇺🇸 美国_03 - v2raydog.com",
       "country_region": "美国",
-      "protocol": "vless",
-      "tcp_ms": 1211.26
+      "protocol": "ss",
+      "tcp_ms": 243.23
     },
     {
-      "name": "🇺🇸 美国_07 - v2raydog.com",
-      "country_region": "美国",
+      "name": "🇨🇦 加拿大_04 - v2raydog.com",
+      "country_region": "加拿大",
       "protocol": "vless",
-      "tcp_ms": 1247.81
+      "tcp_ms": 245.06
     },
     {
-      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "name": "🇳🇱 荷兰_02 - v2raydog.com",
+      "country_region": "荷兰",
+      "protocol": "vless",
+      "tcp_ms": 260.33
+    },
+    {
+      "name": "🇮🇹 意大利_06 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 1356.82
+      "tcp_ms": 260.62
+    },
+    {
+      "name": "🇩🇪 德国_08 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 260.71
+    },
+    {
+      "name": "🇺🇸 美国_06 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "ss",
+      "tcp_ms": 260.88
+    },
+    {
+      "name": "🇰🇿 哈萨克斯坦_01 - v2raydog.com",
+      "country_region": "KZ",
+      "protocol": "vless",
+      "tcp_ms": 262.54
+    },
+    {
+      "name": "🇩🇪 德国_06 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 264.73
+    },
+    {
+      "name": "🇮🇹 意大利_08 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 268.38
+    },
+    {
+      "name": "🇺🇸 美国_04 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 270.82
+    },
+    {
+      "name": "🇩🇪 德国_09 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 273.48
+    },
+    {
+      "name": "🇩🇪 德国_10 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 279.73
+    },
+    {
+      "name": "🇮🇹 意大利_11 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 282.22
+    },
+    {
+      "name": "🇪🇸 西班牙_01 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 282.49
+    },
+    {
+      "name": "🇮🇹 意大利_07 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 284.22
+    },
+    {
+      "name": "🇩🇪 德国_04 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 286.88
+    },
+    {
+      "name": "🇺🇸 美国_05 - v2raydog.com",
+      "country_region": "美国",
+      "protocol": "vless",
+      "tcp_ms": 288.69
+    },
+    {
+      "name": "🇪🇸 西班牙_02 - v2raydog.com",
+      "country_region": "西班牙",
+      "protocol": "ss",
+      "tcp_ms": 291.29
+    },
+    {
+      "name": "🇮🇹 意大利_03 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.67
     },
     {
       "name": "🇮🇹 意大利_09 - v2raydog.com",
       "country_region": "意大利",
       "protocol": "ss",
-      "tcp_ms": 1407.13
+      "tcp_ms": 292.78
+    },
+    {
+      "name": "🇮🇹 意大利_04 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 292.83
+    },
+    {
+      "name": "🇱🇾 利比亚_01 - v2raydog.com",
+      "country_region": "LY",
+      "protocol": "vless",
+      "tcp_ms": 292.99
+    },
+    {
+      "name": "🇱🇹 立陶宛_01 - v2raydog.com",
+      "country_region": "LT",
+      "protocol": "vless",
+      "tcp_ms": 293.14
+    },
+    {
+      "name": "🇮🇹 意大利_10 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 303.2
+    },
+    {
+      "name": "🇮🇹 意大利_02 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 309.19
+    },
+    {
+      "name": "🇩🇪 德国_11 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 310.7
+    },
+    {
+      "name": "🇩🇪 德国_12 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "vless",
+      "tcp_ms": 318.8
+    },
+    {
+      "name": "🇩🇪 德国_02 - v2raydog.com",
+      "country_region": "德国",
+      "protocol": "ss",
+      "tcp_ms": 324.75
+    },
+    {
+      "name": "🇮🇹 意大利_01 - v2raydog.com",
+      "country_region": "意大利",
+      "protocol": "ss",
+      "tcp_ms": 327.64
     }
   ]
 }
