@@ -3,20 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇱 荷兰_02 - v2raydog.com
-  server: foriran.captain-na.com
-  port: 49448
-  type: vless
-  udp: true
-  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
-    short-id: 896ca4
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 - name: 🇩🇪 德国_03 - v2raydog.com
   server: 170.62.194.102
   port: 443
@@ -32,20 +18,6 @@ proxies:
     short-id: eb3f70d5c2adb308
   servername: anytype.io
   client-fingerprint: chrome
-- name: 🇵🇱 波兰_01 - v2raydog.com
-  server: 19636dx.pl15.hollins.pics
-  port: 443
-  type: vless
-  udp: true
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-  tls: true
-  skip-cert-verify: true
-  network: xhttp
-  reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-  servername: 19636dx.pl15.hollins.pics
-  client-fingerprint: chrome
 - name: 🇩🇪 德国_01 - v2raydog.com
   server: 170.62.194.104
   port: 443
@@ -60,20 +32,6 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   servername: anytype.io
-- name: 🇳🇱 荷兰_03 - v2raydog.com
-  server: 212.2.39.52
-  port: 443
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
 - name: 🇩🇪 德国_02 - v2raydog.com
   server: 170.62.194.101
   port: 443
@@ -104,17 +62,29 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
+- name: 🇳🇱 荷兰_03 - v2raydog.com
+  server: 212.2.39.52
+  port: 443
+  type: vless
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇳🇱 荷兰_02 - v2raydog.com
   - 🇩🇪 德国_03 - v2raydog.com
-  - 🇵🇱 波兰_01 - v2raydog.com
   - 🇩🇪 德国_01 - v2raydog.com
-  - 🇳🇱 荷兰_03 - v2raydog.com
   - 🇩🇪 德国_02 - v2raydog.com
   - 🇹🇷 土耳其_01 - v2raydog.com
+  - 🇳🇱 荷兰_03 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线

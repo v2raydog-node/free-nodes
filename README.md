@@ -8,9 +8,9 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-23 08:00:10 | 8 | 200 ms（荷兰） |
+| 2026-12-23 20:00:12 | 5 | 224 ms（德国） |
 
-**国家/地区**：土耳其、德国、波兰、荷兰  
+**国家/地区**：土耳其、德国、荷兰  
 **节点协议**：VLESS  
 **更新时段**：每日 08:00、20:00
 
@@ -20,14 +20,11 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇳🇱 荷兰_02 | 荷兰 | VLESS | 200 ms |
-| 🇩🇪 德国_03 | 德国 | VLESS | 217 ms |
-| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 226 ms |
-| 🇵🇱 波兰_01 | 波兰 | VLESS | 228 ms |
-| 🇩🇪 德国_01 | 德国 | VLESS | 234 ms |
-| 🇩🇪 德国_02 | 德国 | VLESS | 250 ms |
-| 🇳🇱 荷兰_03 | 荷兰 | VLESS | 264 ms |
-| 🇹🇷 土耳其_01 | 土耳其 | VLESS | 323 ms |
+| 🇩🇪 德国_01 | 德国 | VLESS | 224 ms |
+| 🇩🇪 德国_03 | 德国 | VLESS | 225 ms |
+| 🇩🇪 德国_02 | 德国 | VLESS | 227 ms |
+| 🇳🇱 荷兰_03 | 荷兰 | VLESS | 270 ms |
+| 🇹🇷 土耳其_01 | 土耳其 | VLESS | 341 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -81,11 +78,8 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&type=tcp&headerType=http&path=%2F&host=technolife.com&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&sid=896ca4&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_02
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl15.fenwould.pics:443?security=reality&type=tcp&packetEncoding=xudp&sni=55661dt.nl15.fenwould.pics&fp=chrome&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=anytype.io&allowInsecure=1&fp=chrome&security=reality&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
-vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?security=reality&type=xhttp&path=%2Fb8781628721c&host=19636dx.pl15.hollins.pics&packetEncoding=xudp&sni=19636dx.pl15.hollins.pics&fp=chrome&sid=466cbc3ae8aac71c&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&mode=auto&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_01
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_01
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=anytype.io&allowInsecure=1&fp=chrome&security=reality&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?&security=reality&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=firefox&sni=anytype.io&type=tcp&headerType=none&host=anytype.io&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_02
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_03
 vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&type=tcp&packetEncoding=none&sni=6eceedt.tr2.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=35743ad235e9b7aa&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6_01
