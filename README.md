@@ -8,9 +8,9 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-23 20:00:12 | 5 | 224 ms（德国） |
+| 2026-12-24 08:00:07 | 13 | 193 ms（荷兰） |
 
-**国家/地区**：土耳其、德国、荷兰  
+**国家/地区**：LT、加拿大、德国、意大利、瑞典、美国、荷兰  
 **节点协议**：VLESS  
 **更新时段**：每日 08:00、20:00
 
@@ -20,11 +20,19 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇩🇪 德国_01 | 德国 | VLESS | 224 ms |
-| 🇩🇪 德国_03 | 德国 | VLESS | 225 ms |
-| 🇩🇪 德国_02 | 德国 | VLESS | 227 ms |
-| 🇳🇱 荷兰_03 | 荷兰 | VLESS | 270 ms |
-| 🇹🇷 土耳其_01 | 土耳其 | VLESS | 341 ms |
+| 🇳🇱 荷兰_02 | 荷兰 | VLESS | 193 ms |
+| 🇨🇦 加拿大_01 | 加拿大 | VLESS | 209 ms |
+| 🇩🇪 德国_04 | 德国 | VLESS | 212 ms |
+| 🇺🇸 美国_01 | 美国 | VLESS | 214 ms |
+| 🇩🇪 德国_01 | 德国 | VLESS | 219 ms |
+| 🇩🇪 德国_02 | 德国 | VLESS | 226 ms |
+| 🇩🇪 德国_03 | 德国 | VLESS | 226 ms |
+| 🇳🇱 荷兰_03 | 荷兰 | VLESS | 246 ms |
+| 🇸🇪 瑞典_01 | 瑞典 | VLESS | 249 ms |
+| 🇮🇹 意大利_01 | 意大利 | VLESS | 259 ms |
+| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 268 ms |
+| 🇮🇹 意大利_02 | 意大利 | VLESS | 270 ms |
+| 🇱🇹 立陶宛_01 | LT | VLESS | 299 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -78,11 +86,19 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_01
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=anytype.io&allowInsecure=1&fp=chrome&security=reality&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?&security=reality&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=firefox&sni=anytype.io&type=tcp&headerType=none&host=anytype.io&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_02
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_03
-vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&type=tcp&packetEncoding=none&sni=6eceedt.tr2.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=35743ad235e9b7aa&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6_01
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&security=reality&sni=76574ct.nl8.h1clayd.click&fp=safari&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_02
+vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=raw&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD_01
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=firefox&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_04
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=firefox&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_02
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.103:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=chrome&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.214:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&packet-encoding=xudp&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A8%F0%9F%87%A6%20%E5%8A%A0%E6%8B%BF%E5%A4%A7_01
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@199.19.77.87:443?encryption=none&security=reality&sni=a5f590g.nl26.hopnode.icu&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&type=grpc&authority=&serviceName=929bd1552ca3&mode=gun&insecure=0#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_03
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8_01
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?&security=reality&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=chrome&sni=anytype.io&type=tcp&headerType=none&host=anytype.io&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_01
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.70:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9_01
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.97:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9_02
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?encryption=none&security=reality&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B_01
 ```
 
 ## 客户端下载

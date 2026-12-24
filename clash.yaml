@@ -3,7 +3,22 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国_03 - v2raydog.com
+- name: 🇨🇦 加拿大_01 - v2raydog.com
+  server: 178.93.212.214
+  port: 52014
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇩🇪 德国_04 - v2raydog.com
   server: 170.62.194.102
   port: 443
   type: vless
@@ -17,7 +32,7 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   servername: anytype.io
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇩🇪 德国_01 - v2raydog.com
   server: 170.62.194.104
   port: 443
@@ -32,6 +47,139 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   servername: anytype.io
+  client-fingerprint: chrome
+- name: 🇺🇸 美国_01 - v2raydog.com
+  server: 5.161.18.186
+  port: 443
+  type: vless
+  udp: true
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  tls: true
+  skip-cert-verify: true
+  network: raw
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  servername: www.ya.ru
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰_02 - v2raydog.com
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: safari
+- name: 🇮🇹 意大利_01 - v2raydog.com
+  server: 202.50.253.70
+  port: 52014
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典_01 - v2raydog.com
+  server: 196.196.148.227
+  port: 443
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰_03 - v2raydog.com
+  server: 199.19.77.87
+  port: 443
+  type: vless
+  udp: true
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  skip-cert-verify: true
+  network: grpc
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  servername: a5f590g.nl26.hopnode.icu
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
+- name: 🇮🇹 意大利_02 - v2raydog.com
+  server: 202.50.253.97
+  port: 52014
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇳🇱 荷兰_01 - v2raydog.com
+  server: 212.2.39.52
+  port: 443
+  type: vless
+  udp: true
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇩🇪 德国_03 - v2raydog.com
+  server: 170.62.194.103
+  port: 443
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛_01 - v2raydog.com
+  server: 45.88.183.55
+  port: 443
+  type: vless
+  udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇩🇪 德国_02 - v2raydog.com
   server: 170.62.194.101
   port: 443
@@ -47,44 +195,23 @@ proxies:
     short-id: eb3f70d5c2adb308
   servername: anytype.io
   client-fingerprint: firefox
-- name: 🇹🇷 土耳其_01 - v2raydog.com
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰_03 - v2raydog.com
-  server: 212.2.39.52
-  port: 443
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇩🇪 德国_03 - v2raydog.com
+  - 🇨🇦 加拿大_01 - v2raydog.com
+  - 🇩🇪 德国_04 - v2raydog.com
   - 🇩🇪 德国_01 - v2raydog.com
-  - 🇩🇪 德国_02 - v2raydog.com
-  - 🇹🇷 土耳其_01 - v2raydog.com
+  - 🇺🇸 美国_01 - v2raydog.com
+  - 🇳🇱 荷兰_02 - v2raydog.com
+  - 🇮🇹 意大利_01 - v2raydog.com
+  - 🇸🇪 瑞典_01 - v2raydog.com
   - 🇳🇱 荷兰_03 - v2raydog.com
+  - 🇮🇹 意大利_02 - v2raydog.com
+  - 🇳🇱 荷兰_01 - v2raydog.com
+  - 🇩🇪 德国_03 - v2raydog.com
+  - 🇱🇹 立陶宛_01 - v2raydog.com
+  - 🇩🇪 德国_02 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
