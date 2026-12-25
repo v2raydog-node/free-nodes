@@ -8,10 +8,10 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-25 08:00:05 | 7 | 169 ms（德国） |
+| 2026-12-25 20:00:08 | 10 | 208 ms（荷兰） |
 
-**国家/地区**：KZ、LT、NG、德国、瑞典、荷兰  
-**节点协议**：VLESS、VMESS  
+**国家/地区**：巴西、瑞典、美国、荷兰  
+**节点协议**：SS、VLESS  
 **更新时段**：每日 08:00、20:00
 
 ## 节点延迟
@@ -20,13 +20,16 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇩🇪 德国_01 | 德国 | VMESS | 169 ms |
-| 🇳🇱 荷兰_02 | 荷兰 | VLESS | 174 ms |
-| 🇱🇹 立陶宛_01 | LT | VLESS | 205 ms |
-| 🇸🇪 瑞典_01 | 瑞典 | VLESS | 237 ms |
-| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 257 ms |
-| 🇰🇿 哈萨克斯坦_01 | KZ | VLESS | 305 ms |
-| 🇳🇬 尼日利亚_01 | NG | VLESS | 408 ms |
+| 🇳🇱 荷兰_03 | 荷兰 | VLESS | 208 ms |
+| 🇺🇸 美国_01 | 美国 | SS | 209 ms |
+| 🇳🇱 荷兰_02 | 荷兰 | VLESS | 209 ms |
+| 🇸🇪 瑞典_01 | 瑞典 | VLESS | 217 ms |
+| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 254 ms |
+| 🇧🇷 巴西_03 | 巴西 | SS | 323 ms |
+| 🇧🇷 巴西_04 | 巴西 | VLESS | 333 ms |
+| 🇧🇷 巴西_02 | 巴西 | VLESS | 334 ms |
+| 🇧🇷 巴西_01 | 巴西 | SS | 340 ms |
+| 🇧🇷 巴西_05 | 巴西 | VLESS | 342 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -80,13 +83,16 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HqfCfh6og5b635Zu9XzAxIiwiYWRkIjoiNTcuMTMxLjE1MS4xMjYiLCJwb3J0Ijo0NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImlkIjoiMzQ1NDJhN2ItYTRhMS00MjRiLWEyMDEtZjFhNDQyZWJiOTAzIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?security=reality&type=tcp&packetEncoding=xudp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_02
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443?&security=reality&flow=xtls-rprx-vision&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e&fp=firefox&sni=lt.bvps.cloud&type=tcp&headerType=none&host=lt.bvps.cloud&path=%2F#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B_01
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8_01
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
-vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6_01
-vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none&host=da1c91t.es2.hopnode.icu#%F0%9F%87%B3%F0%9F%87%AC%20%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A_01
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?security=reality&type=tcp&packetEncoding=xudp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_03
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.112:19999#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD_01
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_02
+vless://5e080dc4-90ba-4cf1-b87b-cb6c1618c441@212.2.34.190:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=3f5607t.nl16.dunmore.icu&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&sid=9efb5271d6c5a1c1&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.25:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_04
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.61:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_02
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.45:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_03
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.52:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_05
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.9:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_01
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@153.56.231.178:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=random&packet-encoding=xudp&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8_01
 ```
 
 ## 客户端下载
