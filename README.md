@@ -8,10 +8,10 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-24 20:00:06 | 5 | 235 ms（德国） |
+| 2026-12-25 08:00:05 | 7 | 169 ms（德国） |
 
-**国家/地区**：LT、德国、荷兰  
-**节点协议**：VLESS  
+**国家/地区**：KZ、LT、NG、德国、瑞典、荷兰  
+**节点协议**：VLESS、VMESS  
 **更新时段**：每日 08:00、20:00
 
 ## 节点延迟
@@ -20,11 +20,13 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇩🇪 德国_03 | 德国 | VLESS | 235 ms |
-| 🇩🇪 德国_02 | 德国 | VLESS | 240 ms |
-| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 244 ms |
-| 🇩🇪 德国_01 | 德国 | VLESS | 253 ms |
-| 🇱🇹 立陶宛_01 | LT | VLESS | 296 ms |
+| 🇩🇪 德国_01 | 德国 | VMESS | 169 ms |
+| 🇳🇱 荷兰_02 | 荷兰 | VLESS | 174 ms |
+| 🇱🇹 立陶宛_01 | LT | VLESS | 205 ms |
+| 🇸🇪 瑞典_01 | 瑞典 | VLESS | 237 ms |
+| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 257 ms |
+| 🇰🇿 哈萨克斯坦_01 | KZ | VLESS | 305 ms |
+| 🇳🇬 尼日利亚_01 | NG | VLESS | 408 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -78,11 +80,13 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=chrome&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=firefox&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_02
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@199.19.77.87:443?encryption=none&security=reality&sni=a5f590g.nl26.hopnode.icu&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&type=grpc&authority=&serviceName=929bd1552ca3&mode=gun&insecure=0#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anytype.io&fp=firefox&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_01
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?type=tcp&security=reality&sni=bdc5a0t.lt4.h1clayd.click&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&allowInsecure=1#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B_01
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HqfCfh6og5b635Zu9XzAxIiwiYWRkIjoiNTcuMTMxLjE1MS4xMjYiLCJwb3J0Ijo0NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6IiIsImlkIjoiMzQ1NDJhN2ItYTRhMS00MjRiLWEyMDEtZjFhNDQyZWJiOTAzIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?security=reality&type=tcp&packetEncoding=xudp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_02
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443?&security=reality&flow=xtls-rprx-vision&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e&fp=firefox&sni=lt.bvps.cloud&type=tcp&headerType=none&host=lt.bvps.cloud&path=%2F#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B_01
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8_01
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6_01
+vless://55bd4521-3f45-4749-9855-6f37d0140984@199.19.77.70:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3&type=tcp&headerType=none&host=da1c91t.es2.hopnode.icu#%F0%9F%87%B3%F0%9F%87%AC%20%E5%B0%BC%E6%97%A5%E5%88%A9%E4%BA%9A_01
 ```
 
 ## 客户端下载
