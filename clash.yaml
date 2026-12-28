@@ -3,129 +3,43 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典_01 - v2raydog.com
-  server: 196.196.148.227
+- name: 🇨🇿 捷克_01 - v2raydog.com
+  server: 46.28.70.173
   port: 443
   type: vless
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇩🇪 德国_01 - v2raydog.com
-  server: 82.153.62.145
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国_04 - v2raydog.com
-  server: 185.184.128.1
-  port: 22
-  type: ss
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-- name: 🇩🇪 德国_02 - v2raydog.com
-  server: 82.153.62.181
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国_03 - v2raydog.com
-  server: 64.204.147.90
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士_01 - v2raydog.com
-  server: 178.83.209.160
-  port: 52014
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
   tls: true
   skip-cert-verify: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国_05 - v2raydog.com
-  server: 151.242.31.70
-  port: 52014
+    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+    short-id: 2c15383bd35ced09
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰_01 - v2raydog.com
+  server: 177.202.71.199
+  port: 2053
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
   tls: true
   skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: grpc
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇧🇷 巴西_01 - v2raydog.com
-  server: 151.244.213.36
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西_02 - v2raydog.com
-  server: 151.244.213.45
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西_05 - v2raydog.com
-  server: 151.244.213.27
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西_03 - v2raydog.com
-  server: 151.244.213.9
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西_04 - v2raydog.com
-  server: 151.244.213.54
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
+    short-id: a1b2c3d4e5f6a7b8
+  servername: www.asus.com
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇸🇪 瑞典_01 - v2raydog.com
-  - 🇩🇪 德国_01 - v2raydog.com
-  - 🇩🇪 德国_04 - v2raydog.com
-  - 🇩🇪 德国_02 - v2raydog.com
-  - 🇩🇪 德国_03 - v2raydog.com
-  - 🇨🇭 瑞士_01 - v2raydog.com
-  - 🇩🇪 德国_05 - v2raydog.com
-  - 🇧🇷 巴西_01 - v2raydog.com
-  - 🇧🇷 巴西_02 - v2raydog.com
-  - 🇧🇷 巴西_05 - v2raydog.com
-  - 🇧🇷 巴西_03 - v2raydog.com
-  - 🇧🇷 巴西_04 - v2raydog.com
+  - 🇨🇿 捷克_01 - v2raydog.com
+  - 🇵🇱 波兰_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线

@@ -8,10 +8,10 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-28 08:00:06 | 12 | 188 ms（德国） |
+| 2026-12-28 20:00:10 | 2 | 197 ms（CZ） |
 
-**国家/地区**：巴西、德国、瑞典、瑞士  
-**节点协议**：SS、VLESS  
+**国家/地区**：CZ、波兰  
+**节点协议**：VLESS  
 **更新时段**：每日 08:00、20:00
 
 ## 节点延迟
@@ -20,18 +20,8 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇩🇪 德国_04 | 德国 | SS | 188 ms |
-| 🇸🇪 瑞典_01 | 瑞典 | VLESS | 196 ms |
-| 🇩🇪 德国_01 | 德国 | SS | 198 ms |
-| 🇩🇪 德国_02 | 德国 | SS | 221 ms |
-| 🇩🇪 德国_03 | 德国 | SS | 270 ms |
-| 🇨🇭 瑞士_01 | 瑞士 | VLESS | 279 ms |
-| 🇩🇪 德国_05 | 德国 | VLESS | 292 ms |
-| 🇧🇷 巴西_01 | 巴西 | SS | 319 ms |
-| 🇧🇷 巴西_02 | 巴西 | SS | 321 ms |
-| 🇧🇷 巴西_03 | 巴西 | SS | 321 ms |
-| 🇧🇷 巴西_05 | 巴西 | SS | 323 ms |
-| 🇧🇷 巴西_04 | 巴西 | SS | 346 ms |
+| 🇨🇿 捷克_01 | CZ | VLESS | 197 ms |
+| 🇵🇱 波兰_01 | 波兰 | VLESS | 1208 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -85,18 +75,7 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_04
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_01
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.181:19999#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_02
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&type=tcp&packetEncoding=none&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&sid=5d790b096b251cd7&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8_01
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.209.160:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A8%F0%9F%87%AD%20%E7%91%9E%E5%A3%AB_01
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.31.70:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&packet-encoding=xudp&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_05
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.90:19999#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD_03
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.9:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_03
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.244.213.36:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_01
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.27:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_05
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.45:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_02
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.54:19999#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_04
+vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@177.202.71.199:2053?encryption=none&security=reality&sni=www.asus.com&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8&type=grpc&authority=&serviceName=grpc&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_01
 ```
 
 ## 客户端下载
