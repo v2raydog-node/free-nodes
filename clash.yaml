@@ -3,35 +3,37 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 拉脱维亚_01 - v2raydog.com
-  server: 31.58.46.81
-  port: 8443
-  type: vless
+- name: 🇭🇰 香港_01 - v2raydog.com
+  server: 47.86.198.75
+  port: 80
+  type: vmess
   udp: true
-  uuid: 61256f14-a0a7-5bbe-864d-af285fb94799
-  tls: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
   skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0
-    short-id: 2213b3d6
-  servername: lsm.lv
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
 - name: 🇳🇱 荷兰_01 - v2raydog.com
-  server: 13.141.36.136
+  server: 79.182.39.16
   port: 443
   type: vless
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   skip-cert-verify: true
-  network: xhttp
+  network: grpc
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: ios
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
 - name: 🇵🇱 波兰_01 - v2raydog.com
   server: 45.194.66.124
   port: 9443
@@ -62,30 +64,46 @@ proxies:
     short-id: a42edba9fd083572
   servername: kz2.s812331.shop
   client-fingerprint: firefox
-- name: 🇹🇷 土耳其_01 - v2raydog.com
-  server: 164.5.225.111
-  port: 443
+- name: 🇫🇷 法国_01 - v2raydog.com
+  server: 38.109.228.149
+  port: 52014
   type: vless
   udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   skip-cert-verify: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国_01 - v2raydog.com
+  server: 69.63.214.118
+  port: 8880
+  type: vmess
+  udp: true
+  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇱🇻 拉脱维亚_01 - v2raydog.com
+  - 🇭🇰 香港_01 - v2raydog.com
   - 🇳🇱 荷兰_01 - v2raydog.com
   - 🇵🇱 波兰_01 - v2raydog.com
   - 🇰🇿 哈萨克斯坦_01 - v2raydog.com
-  - 🇹🇷 土耳其_01 - v2raydog.com
+  - 🇫🇷 法国_01 - v2raydog.com
+  - 🇺🇸 美国_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
