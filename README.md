@@ -8,9 +8,9 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-28 20:00:10 | 2 | 197 ms（CZ） |
+| 2026-12-29 08:00:06 | 5 | 174 ms（荷兰） |
 
-**国家/地区**：CZ、波兰  
+**国家/地区**：KZ、LV、土耳其、波兰、荷兰  
 **节点协议**：VLESS  
 **更新时段**：每日 08:00、20:00
 
@@ -20,8 +20,11 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇨🇿 捷克_01 | CZ | VLESS | 197 ms |
-| 🇵🇱 波兰_01 | 波兰 | VLESS | 1208 ms |
+| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 174 ms |
+| 🇱🇻 拉脱维亚_01 | LV | VLESS | 177 ms |
+| 🇵🇱 波兰_01 | 波兰 | VLESS | 203 ms |
+| 🇹🇷 土耳其_01 | 土耳其 | VLESS | 286 ms |
+| 🇰🇿 哈萨克斯坦_01 | KZ | VLESS | 308 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -75,7 +78,11 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@177.202.71.199:2053?encryption=none&security=reality&sni=www.asus.com&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8&type=grpc&authority=&serviceName=grpc&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_01
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
+vless://61256f14-a0a7-5bbe-864d-af285fb94799@31.58.46.81:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lsm.lv&fp=chrome&pbk=xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0&sid=2213b3d6&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BB%20%E6%8B%89%E8%84%B1%E7%BB%B4%E4%BA%9A_01
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_01
+vless://45e66283-51ea-4184-8104-bef27b73b989@164.5.225.111:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6eceedt.tr2.safetunn.shop&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6_01
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6_01
 ```
 
 ## 客户端下载

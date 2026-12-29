@@ -3,43 +3,89 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克_01 - v2raydog.com
-  server: 46.28.70.173
-  port: 443
+- name: 🇱🇻 拉脱维亚_01 - v2raydog.com
+  server: 31.58.46.81
+  port: 8443
   type: vless
   udp: true
-  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  uuid: 61256f14-a0a7-5bbe-864d-af285fb94799
   tls: true
   skip-cert-verify: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
-    short-id: 2c15383bd35ced09
-  servername: www.ubuntu.com
+    public-key: xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0
+    short-id: 2213b3d6
+  servername: lsm.lv
   client-fingerprint: chrome
-- name: 🇵🇱 波兰_01 - v2raydog.com
-  server: 177.202.71.199
-  port: 2053
+- name: 🇳🇱 荷兰_01 - v2raydog.com
+  server: 13.141.36.136
+  port: 443
   type: vless
   udp: true
-  uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   skip-cert-verify: true
-  network: grpc
+  network: xhttp
   reality-opts:
-    public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
-    short-id: a1b2c3d4e5f6a7b8
-  servername: www.asus.com
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: grpc
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: ios
+- name: 🇵🇱 波兰_01 - v2raydog.com
+  server: 45.194.66.124
+  port: 9443
+  type: vless
+  udp: true
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  servername: sirnichki.online
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦_01 - v2raydog.com
+  server: 176.12.79.55
+  port: 443
+  type: vless
+  udp: true
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572
+  servername: kz2.s812331.shop
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其_01 - v2raydog.com
+  server: 164.5.225.111
+  port: 443
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇨🇿 捷克_01 - v2raydog.com
+  - 🇱🇻 拉脱维亚_01 - v2raydog.com
+  - 🇳🇱 荷兰_01 - v2raydog.com
   - 🇵🇱 波兰_01 - v2raydog.com
+  - 🇰🇿 哈萨克斯坦_01 - v2raydog.com
+  - 🇹🇷 土耳其_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
