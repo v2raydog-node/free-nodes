@@ -3,99 +3,51 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇾 利比亚_01 - v2raydog.com
-  server: 143.203.216.2
-  port: 8443
-  type: vless
+- name: 🇭🇰 香港_01 - v2raydog.com
+  server: 47.86.198.75
+  port: 80
+  type: vmess
   udp: true
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  tls: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
   skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
-    short-id: ddb96e4b4dc953d5
-  servername: max.ru
-  client-fingerprint: qq
-- name: 🇵🇱 波兰_01 - v2raydog.com
-  server: 45.194.66.124
-  port: 9443
-  type: vless
-  udp: true
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  servername: sirnichki.online
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利_02 - v2raydog.com
-  server: 202.50.253.56
-  port: 19999
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: 🇩🇪 德国_01 - v2raydog.com
+  server: 47.87.184.48
+  port: 443
   type: ss
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_01 - v2raydog.com
-  server: 202.50.253.74
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利_03 - v2raydog.com
-  server: 202.50.253.83
-  port: 19999
-  type: ss
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西_01 - v2raydog.com
-  server: 151.243.137.69
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+- name: 🇳🇱 荷兰_01 - v2raydog.com
+  server: 79.182.39.16
   port: 443
   type: vless
   udp: true
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰_02 - v2raydog.com
-  server: 64.188.91.137
-  port: 36443
-  type: vless
-  udp: true
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   skip-cert-verify: true
   network: grpc
   reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: e0209def94ae5fa0
-  servername: plpl4354.skiki.pro
-  client-fingerprint: chrome
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: pl11grpc1212aa410b
+    grpc-service-name: 5b79e8a94241
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇱🇾 利比亚_01 - v2raydog.com
-  - 🇵🇱 波兰_01 - v2raydog.com
-  - 🇮🇹 意大利_02 - v2raydog.com
-  - 🇮🇹 意大利_01 - v2raydog.com
-  - 🇮🇹 意大利_03 - v2raydog.com
-  - 🇧🇷 巴西_01 - v2raydog.com
-  - 🇵🇱 波兰_02 - v2raydog.com
+  - 🇭🇰 香港_01 - v2raydog.com
+  - 🇩🇪 德国_01 - v2raydog.com
+  - 🇳🇱 荷兰_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
