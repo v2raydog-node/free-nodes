@@ -8,10 +8,10 @@
 
 | 最近更新 | 节点数量 | 最低 TCP 延迟 |
 | --- | ---: | --- |
-| 2026-12-29 20:00:08 | 6 | 37 ms（香港） |
+| 2026-12-30 08:00:06 | 7 | 156 ms（LY） |
 
-**国家/地区**：KZ、法国、波兰、美国、荷兰、香港  
-**节点协议**：VLESS、VMESS  
+**国家/地区**：LY、巴西、意大利、波兰  
+**节点协议**：SS、VLESS  
 **更新时段**：每日 08:00、20:00
 
 ## 节点延迟
@@ -20,12 +20,13 @@
 
 | 节点名称 | 国家/地区 | 协议 | TCP 延迟 |
 | --- | --- | --- | ---: |
-| 🇭🇰 香港_01 | 香港 | VMESS | 37 ms |
-| 🇳🇱 荷兰_01 | 荷兰 | VLESS | 177 ms |
-| 🇵🇱 波兰_01 | 波兰 | VLESS | 188 ms |
-| 🇫🇷 法国_01 | 法国 | VLESS | 238 ms |
-| 🇰🇿 哈萨克斯坦_01 | KZ | VLESS | 279 ms |
-| 🇺🇸 美国_01 | 美国 | VMESS | 1591 ms |
+| 🇱🇾 利比亚_01 | LY | VLESS | 156 ms |
+| 🇵🇱 波兰_01 | 波兰 | VLESS | 214 ms |
+| 🇮🇹 意大利_02 | 意大利 | SS | 245 ms |
+| 🇮🇹 意大利_01 | 意大利 | SS | 272 ms |
+| 🇮🇹 意大利_03 | 意大利 | SS | 283 ms |
+| 🇧🇷 巴西_01 | 巴西 | VLESS | 305 ms |
+| 🇵🇱 波兰_02 | 波兰 | VLESS | 315 ms |
 
 [打开完整延迟记录](latency.json)
 
@@ -79,12 +80,13 @@ V2Ray 与 Shadowrocket 入口使用同一批节点。需要单条导入时，可
 节点列表最多显示25个，订阅后查看全部节点
 
 ```text
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7Ag6aaZ5rivXzAxIiwiYWRkIjoiNDcuODYuMTk4Ljc1IiwicG9ydCI6IjgwIiwidHlwZSI6Im5vbmUiLCJpZCI6ImYwZDM5ODdmLTg0ZjUtNDE3ZC05NWFkLTJhMmYzZGYyYTAwYyIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvc3BuLmh0bWwiLCJob3N0IjoicmVhbG5hbWUuY2hpbmF0ZWxlY29taGsuY29tIiwidGxzIjoiIn0=
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=firefox&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0_01
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.109.228.149:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AB%F0%9F%87%B7%20%E6%B3%95%E5%9B%BD_01
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=qq&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BE%20%E5%88%A9%E6%AF%94%E4%BA%9A_01
 vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_01
-vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%BF%20%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6_01
-vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7gg576O5Zu9XzAxIiwiYWRkIjoiNjkuNjMuMjE0LjExOCIsInBvcnQiOiI4ODgwIiwidHlwZSI6Im5vbmUiLCJpZCI6ImVjMjA3MGY3LTQwN2EtNGI2YS05MjQxLTY4MDU1MzllZjgxNyIsImFpZCI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZWMyMDcwZjctNDA3YS00YjZhLTkyNDEtNjgwNTUzOWVmODE3LXZtIiwiaG9zdCI6Ind3dy5iaW5nLmNvbSIsInRscyI6IiJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.56:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9_02
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.74:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9_01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.83:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9_03
+vless://93cd0a98-d0f4-4d4b-87af-e026bdf3d131@151.243.137.69:443?&security=reality&flow=xtls-rprx-vision&pbk=N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI&sid=6e2db02bd362b772&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20%E5%B7%B4%E8%A5%BF_01
+vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@64.188.91.137:36443?encryption=none&security=reality&sni=plpl4354.skiki.pro&fp=chrome&pbk=gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE&sid=e0209def94ae5fa0&type=grpc&authority=&serviceName=pl11grpc1212aa410b&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0_02
 ```
 
 ## 客户端下载
