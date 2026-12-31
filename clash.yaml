@@ -4,50 +4,113 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 香港_01 - v2raydog.com
-  server: 47.86.198.75
-  port: 80
-  type: vmess
-  udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-- name: 🇩🇪 德国_01 - v2raydog.com
-  server: 47.87.184.48
+  server: 8.210.92.38
   port: 443
-  type: ss
+  type: vless
   udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 🇳🇱 荷兰_01 - v2raydog.com
-  server: 79.182.39.16
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰_02 - v2raydog.com
+  server: 13.141.36.136
   port: 443
   type: vless
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   skip-cert-verify: true
+  network: xhttp
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: ios
+- name: 🇳🇱 荷兰_01 - v2raydog.com
+  server: a-3f5364904830.cuivert.ir
+  port: 443
+  type: ss
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+- name: 🇩🇪 德国_01 - v2raydog.com
+  server: 47.87.181.176
+  port: 443
+  type: ss
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+- name: 🇩🇪 德国_02 - v2raydog.com
+  server: 47.87.184.48
+  port: 443
+  type: ss
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+- name: 🇵🇱 波兰_02 - v2raydog.com
+  server: 177.202.71.199
+  port: 2053
+  type: vless
+  udp: true
+  uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
+  tls: true
+  skip-cert-verify: true
   network: grpc
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
+    public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
+    short-id: a1b2c3d4e5f6a7b8
+  servername: www.asus.com
+  client-fingerprint: chrome
   grpc-opts:
-    grpc-service-name: 5b79e8a94241
+    grpc-service-name: grpc
+- name: 🇸🇪 瑞典_01 - v2raydog.com
+  server: 82.41.162.192
+  port: 443
+  type: vless
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰_01 - v2raydog.com
+  server: 45.194.66.124
+  port: 9443
+  type: vless
+  udp: true
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  servername: sirnichki.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
   - 🇭🇰 香港_01 - v2raydog.com
-  - 🇩🇪 德国_01 - v2raydog.com
+  - 🇳🇱 荷兰_02 - v2raydog.com
   - 🇳🇱 荷兰_01 - v2raydog.com
+  - 🇩🇪 德国_01 - v2raydog.com
+  - 🇩🇪 德国_02 - v2raydog.com
+  - 🇵🇱 波兰_02 - v2raydog.com
+  - 🇸🇪 瑞典_01 - v2raydog.com
+  - 🇵🇱 波兰_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
