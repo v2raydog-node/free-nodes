@@ -1,132 +1,84 @@
 {
-  "tested_at": "2026-12-31T20:00:07+08:00",
+  "tested_at": "2027-01-01T08:00:06+08:00",
   "method": "TCP connect",
   "nodes": [
     {
       "name": "🇳🇱 荷兰_01 - v2raydog.com",
       "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 166.14
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 176.99
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
       "protocol": "ss",
-      "tcp_ms": 194.57
+      "tcp_ms": 206.56
     },
     {
       "name": "🇵🇱 波兰_01 - v2raydog.com",
       "country_region": "波兰",
       "protocol": "vless",
-      "tcp_ms": 227.94
+      "tcp_ms": 222.27
     },
     {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
       "protocol": "vless",
-      "tcp_ms": 236.11
+      "tcp_ms": 302.28
     }
   ],
   "clash": [
     {
       "name": "🇳🇱 荷兰_01 - v2raydog.com",
       "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 166.14
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 176.99
+      "protocol": "ss",
+      "tcp_ms": 206.56
     },
     {
       "name": "🇵🇱 波兰_01 - v2raydog.com",
       "country_region": "波兰",
       "protocol": "vless",
-      "tcp_ms": 227.94
+      "tcp_ms": 222.27
     },
     {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
       "protocol": "vless",
-      "tcp_ms": 236.11
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "ss",
-      "tcp_ms": 1186.67
+      "tcp_ms": 330.16
     }
   ],
   "v2ray": [
     {
       "name": "🇳🇱 荷兰_01 - v2raydog.com",
       "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 173.26
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 190.69
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
       "protocol": "ss",
-      "tcp_ms": 194.57
+      "tcp_ms": 225.71
     },
     {
       "name": "🇵🇱 波兰_01 - v2raydog.com",
       "country_region": "波兰",
       "protocol": "vless",
-      "tcp_ms": 251.77
+      "tcp_ms": 246.55
     },
     {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
       "protocol": "vless",
-      "tcp_ms": 347.88
+      "tcp_ms": 302.28
     }
   ],
   "shadowrocket": [
     {
       "name": "🇳🇱 荷兰_01 - v2raydog.com",
       "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 173.26
-    },
-    {
-      "name": "🇳🇱 荷兰_03 - v2raydog.com",
-      "country_region": "荷兰",
-      "protocol": "vless",
-      "tcp_ms": 190.69
-    },
-    {
-      "name": "🇳🇱 荷兰_04 - v2raydog.com",
-      "country_region": "荷兰",
       "protocol": "ss",
-      "tcp_ms": 194.57
+      "tcp_ms": 225.71
     },
     {
       "name": "🇵🇱 波兰_01 - v2raydog.com",
       "country_region": "波兰",
       "protocol": "vless",
-      "tcp_ms": 251.77
+      "tcp_ms": 246.55
     },
     {
-      "name": "🇳🇱 荷兰_02 - v2raydog.com",
-      "country_region": "荷兰",
+      "name": "🇬🇧 英国_01 - v2raydog.com",
+      "country_region": "英国",
       "protocol": "vless",
-      "tcp_ms": 347.88
+      "tcp_ms": 302.28
     }
   ]
 }
