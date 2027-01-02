@@ -3,64 +3,21 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡_01 - v2raydog.com
-  server: aisplay.ais.co.th
-  port: 80
-  type: vless
-  udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  servername: aisplay.ais.co.th
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇺🇸 美国_01 - v2raydog.com
-  server: 38.91.100.217
-  port: 52014
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国_01 - v2raydog.com
-  server: static5.cnavippanel.com
-  port: 6655
-  type: vless
-  udp: true
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
-  tls: true
-  skip-cert-verify: true
-  network: tcp
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-  servername: tgju.org
-  client-fingerprint: edge
-- name: 🇵🇱 波兰_01 - v2raydog.com
-  server: 177.202.71.170
+- name: 🇺🇸 美国_02 - v2raydog.com
+  server: 47.251.172.5
   port: 443
   type: vless
   udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: d37e011f-9db7-4a80-ad00-7ebdaf07a04e
   tls: true
   skip-cert-verify: true
   network: tcp
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
+    public-key: mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs
+    short-id: 8c83497c
+  servername: www.intel.com
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰_01 - v2raydog.com
   server: 144.31.150.26
   port: 443
@@ -90,25 +47,54 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇺🇸 美国_01 - v2raydog.com
+  server: 68.67.199.70
+  port: 52014
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: true
+  network: raw
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国_01 - v2raydog.com
-  server: 38.109.228.106
+- name: 🇬🇧 英国_01 - v2raydog.com
+  server: 172.99.190.83
   port: 19999
   type: ss
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇾 利比亚_01 - v2raydog.com
+  server: 143.203.216.2
+  port: 8443
+  type: vless
+  udp: true
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  tls: true
+  skip-cert-verify: true
+  network: tcp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: ddb96e4b4dc953d5
+  servername: max.ru
+  client-fingerprint: qq
 proxy-groups:
 - name: 手动选线
   type: select
   proxies:
-  - 🇸🇬 新加坡_01 - v2raydog.com
-  - 🇺🇸 美国_01 - v2raydog.com
-  - 🇩🇪 德国_01 - v2raydog.com
-  - 🇵🇱 波兰_01 - v2raydog.com
+  - 🇺🇸 美国_02 - v2raydog.com
   - 🇫🇮 芬兰_01 - v2raydog.com
   - 🇳🇱 荷兰_01 - v2raydog.com
-  - 🇫🇷 法国_01 - v2raydog.com
+  - 🇺🇸 美国_01 - v2raydog.com
+  - 🇬🇧 英国_01 - v2raydog.com
+  - 🇱🇾 利比亚_01 - v2raydog.com
   - DIRECT
 rules:
 - MATCH,手动选线
